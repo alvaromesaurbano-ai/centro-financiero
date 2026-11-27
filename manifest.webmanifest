@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Centro Financiero",
+  "short_name": "Finanzas",
+  "description": "Control financiero y patrimonial personal. Datos guardados sólo en este dispositivo.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./#/overview",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#efede9",
+  "theme_color": "#efede9",
+  "categories": [
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
